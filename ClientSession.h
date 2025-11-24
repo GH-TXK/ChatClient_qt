@@ -1,0 +1,4 @@
+#ifndef CLIENTSESSION_H
+#define CLIENTSESSION_H
+
+#endif // CLIENTSESSION_H
